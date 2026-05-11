@@ -1,0 +1,88 @@
+.projectIntroGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.projectFacts {
+  max-width: 540px;
+}
+
+.projectFacts p {
+  margin-bottom: 18px;
+}
+
+.caseStudyGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin: 35px 0;
+}
+
+.caseStudyImage {
+  margin: 0;
+}
+
+.caseStudyImage img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  object-position: top;
+  background: #111;
+  border: 1px solid #d7d7d7;
+  display: block;
+}
+
+.caseStudyImage figcaption {
+  margin-top: 10px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.singleCaseImage {
+  max-width: 900px;
+  margin: 35px 0;
+}
+
+.singleCaseImage img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  background: #111;
+  border: 1px solid #d7d7d7;
+  display: block;
+}
+
+.projectDetail h2 {
+  margin-top: 55px;
+  margin-bottom: 18px;
+}
+
+.projectDetail p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #666;
+}
+
+@media (max-width: 850px) {
+  .projectIntroGrid,
+  .caseStudyGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .projectFacts {
+    max-width: none;
+  }
+
+  .caseStudyImage img {
+    height: auto;
+    max-height: 420px;
+  }
+
+  .singleCaseImage {
+    max-width: 100%;
+  }
+}

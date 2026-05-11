@@ -1,0 +1,272 @@
+body {
+  margin: 0;
+  background: #f7f7f7;
+  color: #666;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+.site {
+  max-width: 1550px;
+  margin: 0 auto;
+  padding: 50px 60px;
+}
+
+.header {
+  margin-bottom: 90px;
+}
+
+.logo {
+  display: block;
+  color: #222;
+  text-decoration: none;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  line-height: 1.1;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px 34px;
+  margin-top: 28px;
+}
+
+.nav a {
+  color: #8f8f8f;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+.nav a:hover {
+  color: #222;
+}
+
+.section {
+  margin-bottom: 90px;
+}
+
+.section h2 {
+  color: #2b2b2b;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 32px;
+}
+
+.section h3,
+.projectCard h3 {
+  color: #333;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 28px;
+}
+
+p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.85;
+  font-weight: 400;
+  margin: 0 0 22px;
+}
+
+strong {
+  color: #444;
+  font-weight: 500;
+  font-style: italic;
+}
+
+a {
+  color: #1bb7c8;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #148c99;
+}
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 55px;
+  align-items: start;
+}
+
+.aboutImage {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.boldIntro {
+  color: #444;
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.studioLogos {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.studioLogos img {
+  max-width: 180px;
+  max-height: 90px;
+  object-fit: contain;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #d8d8d8;
+  margin: 90px 0;
+}
+
+.projectGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 95px 55px;
+}
+
+.projectCard {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+.projectImage {
+  height: 285px;
+  background: #222;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.projectImage img,
+.largeImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.projectCard p,
+.projectDetail p {
+  color: #666;
+  font-size: 15.5px;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.projectCard strong,
+.projectDetail strong {
+  color: #444;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.projectActions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.projectLink {
+  display: inline-block;
+  margin-top: 14px;
+  color: #1bb7c8;
+  text-decoration: none;
+  border-bottom: 1px solid #bcecf1;
+}
+
+.projectLink:hover {
+  color: #148c99;
+  border-bottom-color: #148c99;
+}
+
+.projectHero h1 {
+  color: #222;
+  font-size: 56px;
+  line-height: 1.1;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.largeImage {
+  height: 520px;
+  background: #222;
+  overflow: hidden;
+  margin-bottom: 35px;
+}
+
+.experienceList p {
+  color: #666;
+}
+
+.contactLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 20px;
+}
+
+.contactLinks a {
+  color: #7d7d7d;
+  text-decoration: none;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.contactLinks a:hover {
+  color: #1bb7c8;
+  border-bottom: 1px solid #1bb7c8;
+}
+
+@media (max-width: 850px) {
+  .site {
+    padding: 38px 24px;
+  }
+
+  .header {
+    margin-bottom: 70px;
+  }
+
+  .logo {
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  .aboutGrid,
+  .projectGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .projectImage {
+    height: 220px;
+  }
+
+  .aboutImage {
+    height: auto;
+  }
+
+  .projectHero h1 {
+    font-size: 38px;
+  }
+
+  .largeImage {
+    height: 300px;
+  }
+}
