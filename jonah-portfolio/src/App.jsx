@@ -194,6 +194,14 @@ function Home() {
             </a>
 
             <a
+              href="https://iokepa.itch.io"
+              target="_blank"
+              rel="noreferrer"
+            >
+              itch.io
+            </a>
+
+            <a
               href="/resume.pdf"
               target="_blank"
               rel="noreferrer"
